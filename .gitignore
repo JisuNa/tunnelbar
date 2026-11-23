@@ -1,0 +1,19 @@
+/target
+/build/
+/dist/
+*.app/
+*.dmg
+*.pkg
+.DS_Store
+
+# 서명·인증 파일
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+
